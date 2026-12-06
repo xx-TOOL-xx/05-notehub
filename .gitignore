@@ -25,3 +25,5 @@ dist-ssr
 
 # Local environment: holds the NoteHub token, never commit it
 .env
+.vercel
+.env*
